@@ -1,10 +1,10 @@
-# SalesManLab
+# SalesMgt_Lab
 
 **Learn to manage, not just to win.**
 
-A team-level, English-language teaching companion for the Sim-u-sell sales management business game. Designed for Master's students in Marketing & Sales, by Pascal Brassier, Université Clermont Auvergne.
+This is a team-level learning companion for the Sim-u-sell sales management business game, designed for Master's students in Marketing & Sales, by Pascal Brassier, Université Clermont Auvergne.
 
-SalesManLab is independent of Sim-u-sell. It does not submit decisions to the game, access its accounts or use an external AI service. Students continue to play in Sim-u-sell, and record their reasoning and consolidated results here.
+SalesMgt_Lab is independent of Sim-u-sell. It does not submit decisions to the game, access its accounts or use an external AI service. Students continue to play in Sim-u-sell, and record their reasoning and consolidated results here.
 
 ## What the application does
 
